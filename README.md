@@ -1,46 +1,42 @@
-# 이상민 LeeSangMin
+# 이상민 | 문제를 작동하는 서비스로 만드는 개발자
 
-📝 Blog: [min-1225.github.io](https://min-1225.github.io)
+현장에서 발견한 문제를 사용자 흐름으로 정리하고, 팀의 아이디어를 실제로 써 볼 수 있는 웹·AI 서비스로 구현합니다. 최근에는 서비스 통합과 배포, 시연까지 연결하는 작업에 집중하고 있습니다.
 
-AI 기반 문제 해결을 목표로, 알고리즘·데이터 처리·웹 MVP 구현을 함께 학습하고 있습니다.
+[블로그](https://min-1225.github.io) · [알고리즘 학습 기록](https://github.com/min-1225/algorithm-study)
 
-웹 프로젝트는 AI 아이디어를 실제 사용자가 눌러볼 수 있는 MVP로 검증하기 위한 학습 과정의 산출물입니다.
+## 🏆 수상
 
-## Focus
+**INNOHACK 2026 · 코리아스타트업포럼 우수상** — 팀 **marinEar-LQQ**
 
-- AI Application Development
-- Algorithm & Problem Solving
-- Data Processing
-- Service Prototyping
-- React / Next.js for MVP 구현
-- Full-stack MVP Deployment
+선박 VHF 무전과 작업 기록을 비교해, 지시 내용이 다르면 재확인을 안내하는 **marinEar**를 만들었습니다. 저는 팀의 프론트엔드와 분석 엔진이 실제 주소에서 함께 동작하도록 Vercel·Render 배포를 맡고, 시연 영상과 발표를 준비했습니다.
 
-## Tech Stack
+[서비스](https://marinear.vercel.app) · [팀 저장소](https://github.com/marinEar-LQQ/marinear) · [제작 회고](https://min-1225.github.io/hackathon/innohack-2026-marinear/)
 
-- AI/Study: Algorithm, Data Processing, Problem Solving
-- Frontend for MVP: React, Next.js, TypeScript, JavaScript
-- Styling: Tailwind CSS, CSS
-- Backend/API: Spring Boot, Spring Data JPA
-- Realtime: WebSocket, STOMP
-- Database: Supabase (PostgreSQL)
-- Language: Java, TypeScript, JavaScript
-- Deploy/Infra: Vercel (Frontend), Render (Backend), GitHub Actions
-- Tools: Git, GitHub
+## 주요 프로젝트
 
-## Featured Projects
+### [marinEar](https://github.com/marinEar-LQQ/marinear) | 선박 무전 교신 보조 PWA
 
-| Project | Description | Link |
-| --- | --- | --- |
-| **marinEar · INNOHACK 2026** 🏆 코리아스타트업포럼 우수상 | 선박 VHF 무전을 같이 듣고, 내 작업 기록과 다르면 "다시 확인"을 알려 주는 PWA. 외국인 선원을 위한 번역 품질 때문에 오프라인 엔진 대신 Gemini·NVIDIA API 중계 서버로 전환하고, Vercel·Render로 배포 | [Team Repo](https://github.com/marinEar-LQQ/marinear) / [회고](https://min-1225.github.io/hackathon/innohack-2026-marinear/) / [Demo](https://marinear.vercel.app) |
-| KioBridge Assist · BlayBus Hackathon 2026 | React·Spring Boot 기반 배리어프리 버스 발권 MVP. 중단된 키오스크 세션을 6자리 코드로 직원 화면에 연결하고 WebSocket으로 완료 상태를 실시간 동기화 | [Repo](https://github.com/min-1225/BlayBus-hackathon) |
-| VeilNote · CodeGate 2026 | 브라우저 내 비식별화와 Express·Claude를 연결한 AI 회의록·업무 실행 에이전트 | [Portfolio](https://github.com/min-1225/Hackathon-CodeGate-2026) / [Team Repo](https://github.com/TRACEGATE/hackathon_2026) |
-| Shot Up 카페 키오스크 | 터치스크린 카페 키오스크 UI 프로젝트 | [Detail](./shot-up-kiosk) / [Demo](https://kiosk-bice-ten.vercel.app/) |
-| 커플 가계부 | 함께 지출을 기록하고 소비 패턴을 확인하는 가계부 웹앱 | [Detail](./couple-budget) / [Repo](https://github.com/min-1225/budget-web) |
+무전을 문자로 바꾸고 선박명·선석 등 핵심 정보를 작업 기록과 대조합니다. 외국인 선원을 위한 번역과 원음·잡음 완화음 교차 확인을 제공하며, 온라인 분석은 Gemini·NVIDIA API를 중계 서버로 연결했습니다. **담당: 배포 구조 변경 및 통합, Vercel·Render 배포, 시연 준비.**
 
-## Current Status
+### [VeilNote](https://github.com/min-1225/Hackathon-CodeGate-2026) | 개인정보 비식별화 회의록 에이전트
 
-- Java 알고리즘 문제 해결 과정을 꾸준히 기록하고 있습니다.
-- 데이터 흐름과 서비스 구조를 이해하기 위해 Next.js와 Supabase 기반 웹앱을 구현해보고 있습니다.
-- Vercel·Render·Supabase를 연결해 프론트엔드·백엔드·PostgreSQL을 배포하는 흐름을 익혔습니다.
-- 해커톤/공모전 아이디어를 검증 가능한 MVP로 만드는 경험을 쌓고 있습니다.
+민감정보를 브라우저에서 비식별화한 뒤 AI로 회의록과 실행 항목을 생성하는 CodeGate 2026 해커톤 프로젝트입니다. [팀 원본 저장소](https://github.com/TRACEGATE/hackathon_2026)
 
+### [KioBridge Assist](https://github.com/min-1225/BlayBus-hackathon) | 배리어프리 버스 발권 MVP
+
+키오스크에서 중단된 발권 과정을 6자리 코드로 직원 화면에 이어 주고, 완료 상태를 WebSocket으로 실시간 동기화합니다. React와 Spring Boot로 구현했습니다.
+
+### [SecondSign](https://github.com/min-1225/finanacial-hackathon) | 금융상품 가입 전 조건 검증 MVP
+
+사용자가 정한 금융 원칙과 상품설명서의 조건을 대조합니다. AI가 찾은 조건은 원문 근거를 확인한 뒤 규칙 엔진으로 판정하도록 구성했습니다. **담당: MVP 구현·통합.**
+
+## 기술
+
+- **서비스 구현:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
+- **서버·데이터:** Spring Boot, Express, Supabase (PostgreSQL), WebSocket
+- **AI 연동·배포:** Gemini API, Claude API, Vercel, Render, GitHub Actions
+- **학습·문제 해결:** Java, 알고리즘, 데이터 처리
+
+## 다른 작업
+
+[커플 가계부](https://github.com/min-1225/budget-web) · [카페 키오스크](https://github.com/min-1225/min-1225/tree/main/shot-up-kiosk) · [블로그](https://min-1225.github.io)
