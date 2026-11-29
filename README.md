@@ -8,7 +8,7 @@
 
 **INNOHACK 2026 · 코리아스타트업포럼 우수상** — 팀 **marinEar-LQQ**
 
-선박 VHF 무전과 작업 기록을 비교해, 지시 내용이 다르면 재확인을 안내하는 **marinEar**를 만들었습니다. 저는 팀의 프론트엔드와 분석 엔진이 실제 주소에서 함께 동작하도록 Vercel·Render 배포를 맡고, 시연 영상과 발표를 준비했습니다.
+선박 VHF 무전과 작업 기록을 비교해, 지시 내용이 다르면 재확인을 안내하는 **marinEar**를 만들었습니다. 저는 무전 녹음부터 판정까지 이어지는 **전체 처리 파이프라인을 설계**했고, 프론트엔드와 분석 엔진이 실제 주소에서 함께 동작하도록 Vercel·Render 배포를 맡았으며, 시연 영상과 발표를 준비했습니다.
 
 [서비스](https://marinear.vercel.app) · [팀 저장소](https://github.com/marinEar-LQQ/marinear) · [제작 회고](https://min-1225.github.io/hackathon/innohack-2026-marinear/)
 
@@ -16,7 +16,7 @@
 
 ### [marinEar](https://github.com/marinEar-LQQ/marinear) | 선박 무전 교신 보조 PWA
 
-무전을 문자로 바꾸고 선박명·선석 등 핵심 정보를 작업 기록과 대조합니다. 외국인 선원을 위한 번역과 원음·잡음 완화음 교차 확인을 제공하며, 온라인 분석은 Gemini·NVIDIA API를 중계 서버로 연결했습니다. **담당: 배포 구조 변경 및 통합, Vercel·Render 배포, 시연 준비.**
+무전을 문자로 바꾸고 선박명·선석 등 핵심 정보를 작업 기록과 대조합니다. 외국인 선원을 위한 번역과 원음·잡음 완화음 교차 확인을 제공하며, 온라인 분석은 Gemini·NVIDIA API를 중계 서버로 연결했습니다. **담당: 전체 처리 파이프라인 설계(말 구간 자르기 → 원음·완화음 이중 인식 → 교차 검사 → 값 추출 → 기록 비교 → 번역, "불확실하면 확정하지 않는다" 원칙, 인식·번역 엔진을 갈아 끼울 수 있는 구조), 배포 구조 변경 및 통합, Vercel·Render 배포, 시연 준비.**
 
 ### [VeilNote](https://github.com/min-1225/Hackathon-CodeGate-2026) | 개인정보 비식별화 회의록 에이전트
 
