@@ -20,6 +20,10 @@
 
 민감정보를 브라우저에서 비식별화한 뒤 AI로 회의록과 실행 항목을 생성하는 CodeGate 2026 해커톤 프로젝트입니다. [팀 원본 저장소](https://github.com/TRACEGATE/hackathon_2026) **담당:** 백엔드 API, Claude 연동, 서버 측 개인정보 유출 게이트, 프런트엔드 연동, 발표
 
+### [Veil](https://github.com/min-1225/veil-skill) | 개인정보 마스킹 Claude Code 스킬
+
+문서 속 이름·연락처·주민번호·API 키 등을 토큰으로 가리고, Claude가 작업을 마치면 내 컴퓨터에서 원래 값으로 되돌리는 스킬·CLI입니다. VeilNote의 비식별화 엔진을 확장해 CSV·JSON과 한·영·일·중을 지원하고, 독립 평가셋으로 성능을 측정했습니다. [제작기](https://min-1225.github.io/project/veil-skill/) **담당:** 1인 개발 — 기획·구현·평가·배포 (Claude Code 활용)
+
 ### [KioBridge Assist](https://github.com/min-1225/BlayBus-hackathon) | 배리어프리 버스 발권 MVP
 
 키오스크에서 중단된 발권 과정을 6자리 코드로 직원 화면에 이어 주고, 완료 상태를 WebSocket으로 실시간 동기화합니다. React와 Spring Boot로 구현했습니다. **담당:** 저장소·협업 규칙 세팅, 세션 API·WebSocket, PR 통합, 배포
