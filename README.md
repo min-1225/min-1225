@@ -49,4 +49,4 @@ Expo·React Native 고객 앱과 Next.js 매장 주문 보드를 연결한 MVP�
 ## 다른 작업
 
 - **빙글** · Capacitor 기반 Android·iOS 모바일 게임. 오프라인 실행, 네이티브 햅틱, 앱이 백그라운드로 전환될 때 자동 일시정지를 구현했습니다.
-- **[Pipe Guardian](https://github.com/min-1225/pipe-guardian)** · 배관 점검 이미지에서 결함의 변화량과 위험도를 산정해 점검 우선순위를 보여주는 산업 안전 MVP. Spring Boot와 FastAPI를 연동했습니다.
+- **[Pipe Guardian](https://github.com/min-1225/playGround/tree/main/projects/pipe-guardian)** · 배관 점검 이미지에서 결함의 변화량과 위험도를 산정해 점검 우선순위를 보여주는 산업 안전 MVP. Spring Boot와 FastAPI를 연동했습니다.
